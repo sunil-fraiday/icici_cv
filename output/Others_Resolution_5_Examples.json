@@ -1,0 +1,171 @@
+[
+  {
+    "cell_value": ">=4 yrs:45%,OTHERS:0%",
+    "location": "WESTBENGAL",
+    "segment": "SCV >= 2450 GVW Old",
+    "segment_case_type": "Used,Renewal,Renewal Breakin",
+    "aotp_segment": "N/A (SCV has no AOTP)",
+    "dimensions_in_cell": [
+      "years"
+    ],
+    "existing_handling": "Parser sets: Rule1 years=4-99 commission=45%, Rule2 years=None commission=0%. PROBLEM: Rule2 has years=None so it generates rows for ALL ages including >=4, creating overlapping rules instead of explicit complement.",
+    "correct_resolution": [
+      {
+        "commission_pct": 45.0,
+        "years": "4-99",
+        "_note": ">=4 yrs at 45% — explicit rule"
+      },
+      {
+        "commission_pct": 0.0,
+        "years": "1-3",
+        "make": "!=BHARAT BENZ",
+        "_note": "OTHERS = years 1-3 (complement of >=4 within Old segment) at 0%"
+      }
+    ],
+    "reasoning": "Segment is 'Old' so only Old vehicles (years >= 1). Complement of >=4 yrs within Old = 1-3 yrs. Bharat Benz exclusion added since no specific make."
+  },
+  {
+    "cell_value": "OLD|1-3 yrs:0%,OTHERS:25%",
+    "location": "WESTBENGAL",
+    "segment": "GCV 3W Electric",
+    "segment_case_type": "New,Used,Renewal,Renewal Breakin",
+    "aotp_segment": "N/A (GCV 3W has no AOTP)",
+    "dimensions_in_cell": [
+      "case_type",
+      "years"
+    ],
+    "existing_handling": "Parser sets: Rule1 case_type=Old years=1-3 commission=0%, Rule2 case_type=None years=None commission=25%. PROBLEM: Rule2 is a blanket catch-all — no explicit case_type or years complement.",
+    "correct_resolution": [
+      {
+        "commission_pct": 0.0,
+        "case_type": "Used,Renewal,Renewal Breakin",
+        "years": "1-3",
+        "_note": "OLD|1-3 yrs at 0% — explicit rule"
+      },
+      {
+        "commission_pct": 25.0,
+        "case_type": "Used,Renewal,Renewal Breakin",
+        "years": "4-99",
+        "make": "!=BHARAT BENZ",
+        "_note": "OTHERS decomposed: OLD + years NOT 1-3 (i.e. 4+)"
+      },
+      {
+        "commission_pct": 25.0,
+        "case_type": "New",
+        "make": "!=BHARAT BENZ",
+        "_note": "OTHERS decomposed: NEW + all ages (covers remaining case_type)"
+      }
+    ],
+    "reasoning": "Two dimensions (case_type=OLD, years=1-3). OTHERS must cover: (1) OLD + other ages = OLD + 4-99 yrs, (2) NEW + all ages. Together these cover everything except OLD|1-3."
+  },
+  {
+    "cell_value": "Omni|Magic|Eeco:0%,OLD|OTHERS:25%,NEW:0%",
+    "location": "ANDAMAN&NICOBAR (and 6 more locations)",
+    "segment": "PCVTAXI<=1000CC / PCVTAXI>1000CC",
+    "segment_case_type": "New,Used,Renewal,Renewal Breakin",
+    "aotp_segment": "N/A (PCV Taxi has no AOTP)",
+    "dimensions_in_cell": [
+      "model(make)",
+      "case_type"
+    ],
+    "existing_handling": "Parser sets: Rule1 model=Omni,Magic,Eeco commission=0%, Rule2 case_type=Old commission=25% (NO make exclusion!), Rule3 case_type=New commission=0%. PROBLEM: Rule2 has no make/model exclusion — Omni/Magic/Eeco OLD vehicles get BOTH 0% (from Rule1) and 25% (from Rule2), relying on overlap.",
+    "correct_resolution": [
+      {
+        "commission_pct": 0.0,
+        "make": "MARUTI SUZUKI",
+        "model": "OMNI,WagonR MAGIC,EECO",
+        "_note": "Omni|Magic|Eeco at 0% — all case types, specific models"
+      },
+      {
+        "commission_pct": 25.0,
+        "case_type": "Used,Renewal,Renewal Breakin",
+        "make": "!=MARUTI SUZUKI,BHARAT BENZ",
+        "_note": "OLD|OTHERS = Old + all makes except Maruti (which covers Omni/Magic/Eeco)"
+      },
+      {
+        "commission_pct": 25.0,
+        "case_type": "Used,Renewal,Renewal Breakin",
+        "make": "MARUTI SUZUKI",
+        "model": "!=OMNI,WagonR MAGIC,EECO",
+        "_note": "OLD + Maruti models other than Omni/Magic/Eeco (e.g. Super Carry)",
+        "needs_review": true,
+        "review_reason": "Model exclusion (!=OMNI,MAGIC,EECO within Maruti) may not be supported by uploader"
+      },
+      {
+        "commission_pct": 0.0,
+        "case_type": "New",
+        "_note": "NEW at 0% — all makes"
+      }
+    ],
+    "reasoning": "Omni/Magic/Eeco are Maruti models. 'OLD|OTHERS' means OLD + makes/models NOT Omni/Magic/Eeco. Decomposed into: (a) OLD + non-Maruti makes, (b) OLD + Maruti non-Omni/Magic/Eeco models. Rule (b) is tricky because model-level exclusion may not be fully supported — flagged for review. NEW:0% covers all New vehicles regardless of make."
+  },
+  {
+    "cell_value": "COMP|OLD|TATA:0%,COMP|OLD|OTHERS:30%,NEW:0%",
+    "location": "NAGPUR",
+    "segment": "LCV 3.5-7.5T",
+    "segment_case_type": "New,Used,Renewal,Renewal Breakin",
+    "aotp_segment": "LCV 3.5-7.5T",
+    "aotp_cell_value": "57%",
+    "dimensions_in_cell": [
+      "policy_type",
+      "case_type",
+      "make"
+    ],
+    "existing_handling": "Parser sets: Rule1 policy=COMP case_type=Old make=TATA commission=0%, Rule2 policy=COMP case_type=Old make=None commission=30% (NO make exclusion!), Rule3 case_type=New commission=0%. PROBLEM: Rule2 has no make exclusion so TATA|OLD|COMP gets both 0% and 30%.",
+    "correct_resolution": [
+      {
+        "commission_pct": 0.0,
+        "policy_type": "Comprehensive",
+        "case_type": "Used,Renewal,Renewal Breakin",
+        "make": "TATA MOTORS LTD",
+        "_note": "COMP|OLD|TATA at 0%"
+      },
+      {
+        "commission_pct": 30.0,
+        "policy_type": "Comprehensive",
+        "case_type": "Used,Renewal,Renewal Breakin",
+        "make": "!=TATA MOTORS LTD,BHARAT BENZ",
+        "_note": "COMP|OLD|OTHERS = Comp + Old + non-TATA makes at 30%"
+      },
+      {
+        "commission_pct": 0.0,
+        "case_type": "New",
+        "make": "!=BHARAT BENZ",
+        "_note": "NEW at 0% — all makes, all policy types"
+      }
+    ],
+    "reasoning": "Three explicit fragments covering: COMP+OLD+TATA, COMP+OLD+non-TATA, NEW. What about COMP+NEW? Covered by Rule3 (NEW:0%). What about AOTP+OLD? Not mentioned — the AOTP rate (57%) will be applied separately from the CV_AOTP sheet when generating the TP duplicate. Bharat Benz added to exclusion on Others and NEW rules."
+  },
+  {
+    "cell_value": "GJ1:55%,GJ2|TATA:45%,OTHERS:0%",
+    "location": "GUJARAT",
+    "segment": "SCV >= 2450 GVW Old",
+    "segment_case_type": "Used,Renewal,Renewal Breakin",
+    "aotp_segment": "N/A (SCV has no AOTP)",
+    "dimensions_in_cell": [
+      "sub_cluster",
+      "make"
+    ],
+    "existing_handling": "Already in complex_cell_value_mapping.json. Uses specific_rto_codes for GJ2 complement. But missing: GJ2 + non-TATA makes should also be explicitly at 0%. Currently the third rule uses specific_rto_codes (GJ2 RTOs) + make exclusion, which is correct.",
+    "correct_resolution": [
+      {
+        "commission_pct": 55.0,
+        "rto_sub_cluster": "GJ1",
+        "_note": "GJ1 sub-cluster at 55% — all makes (except Bharat Benz via global rule)"
+      },
+      {
+        "commission_pct": 45.0,
+        "rto_sub_cluster": "GJ2",
+        "make": "TATA MOTORS LTD",
+        "_note": "GJ2 + TATA at 45%"
+      },
+      {
+        "commission_pct": 0.0,
+        "rto_sub_cluster": "GJ2",
+        "make": "!=TATA MOTORS LTD,BHARAT BENZ",
+        "_note": "OTHERS decomposed: GJ2 + non-TATA at 0%"
+      }
+    ],
+    "reasoning": "Two dimensions: sub-cluster (GJ1/GJ2) and make (TATA). GJ1 gets 55% for all makes — fully covered. GJ2 gets 45% for TATA only — need explicit 0% for GJ2+non-TATA. No other sub-clusters exist (GJ1+GJ2 = all of GUJARAT). Bharat Benz added to make exclusion on Others rule."
+  }
+]

@@ -1,0 +1,178 @@
+{
+  "_comment": "Curated mapping from CV Grid make names to CFW make variants. Source: cfw_mmv_complete_CV.csv. Manually reviewed to remove incorrect/unrelated matches.",
+
+  "AL": [
+    "ASHOK LEYLAND"
+  ],
+  "ASHOK LEYLAND": [
+    "ASHOK LEYLAND"
+  ],
+  "ASHOKLEYLAND": [
+    "ASHOK LEYLAND"
+  ],
+  "AMW": [
+    "AMW"
+  ],
+  "ACE": [
+    "ACE",
+    "ACE TRACTORS"
+  ],
+  "ATUL": [
+    "ATUL",
+    "ATUL AUTO",
+    "ATUL SHAKTI",
+    "ATUL SANGRAM",
+    "ATUL AUTO LTD"
+  ],
+  "BAJAJ": [
+    "BAJAJ"
+  ],
+  "BHARAT BENZ": [
+    "BHARAT BENZ"
+  ],
+  "BHARATBENZ": [
+    "BHARAT BENZ"
+  ],
+  "CATERPILLAR": [
+    "CATERPILLAR",
+    "CATER PILLER",
+    "CATERPILLAR (I) LTD.",
+    "CATERPILLAR INDIA PVT LTD"
+  ],
+  "CHAMPION": [
+    "CHAMPION"
+  ],
+  "EICHER": [
+    "EICHER MOTORS"
+  ],
+  "EITCHER": [
+    "EICHER MOTORS"
+  ],
+  "ESCORTS": [
+    "ESCORT",
+    "ESCORTS",
+    "ESCORTS LTD",
+    "ESCORTS LTD.",
+    "ESCORT TRACTOR",
+    "ESCORTS LIMITED",
+    "ESCORT KUBOTA LIMITED"
+  ],
+  "FORCE": [
+    "FORCE",
+    "FORCE MOTORS"
+  ],
+  "HERO": [
+    "HERO",
+    "HERO ELECTRIC",
+    "HERO ECO VEHICLES PVT LTD"
+  ],
+  "HONDA": [
+    "HONDA",
+    "HONDA MOTORCYCLE & SCOOTER INDIA LTD"
+  ],
+  "HYUNDAI": [
+    "HYUNDAI",
+    "HYUNDAI MOTORS LTD.",
+    "HYUNDAI CONSTRUCTION CO.",
+    "HYUNDAI CONSTRUCTION EQUP IND PVT LTD",
+    "HYUNDAI CONSTRUCTION EQUIPMENT PVT LTD"
+  ],
+  "ISUZU": [
+    "ISUZU",
+    "SML ISUZU",
+    "SML ISUZU LTD",
+    "SML ISUZU LIMITED",
+    "ISUZU MOTORS INDIA PRIVATE LIMITED"
+  ],
+  "JCB": [
+    "JCB",
+    "JCB CRANE",
+    "JCB INDIA",
+    "JCB INDIA LTD",
+    "JCB INDIA LIMITED"
+  ],
+  "JOHN DEERE": [
+    "JOHN DEERE"
+  ],
+  "KOMATSU": [
+    "KOMATSU",
+    "KOMATSU LIMITED"
+  ],
+  "L&T": [
+    "L&T",
+    "L & T",
+    "LARSEN & TOUBRO",
+    "LARSEN AND TOUBRO"
+  ],
+  "LOHIA": [
+    "LOHIA",
+    "LOHIA AUTO"
+  ],
+  "M&M": [
+    "MAHINDRA AND MAHINDRA"
+  ],
+  "MAHINDRA": [
+    "MAHINDRA AND MAHINDRA"
+  ],
+  "MAN": [
+    "MAN",
+    "MAN TRUCKS",
+    "MAN TRUCKS INDIA",
+    "MAN TRUCK INDIA PVT LTD",
+    "MAN TRUCKS INDIA PVT LTD"
+  ],
+  "MARUTI": [
+    "MARUTI"
+  ],
+  "NEW HOLLAND": [
+    "NEW HOLLAND",
+    "CASE NEW HOLLAND"
+  ],
+  "PIAGGIO": [
+    "PIAGGIO"
+  ],
+  "SCANIA": [
+    "SCANIA"
+  ],
+  "SCOOTERS INDIA": [
+    "SCOOTERS INDIA"
+  ],
+  "SML": [
+    "SML ISUZU",
+    "SML ISUZU LTD",
+    "SML ISUZU LIMITED"
+  ],
+  "SML ISUZU": [
+    "SML ISUZU",
+    "SML ISUZU LTD",
+    "SML ISUZU LIMITED"
+  ],
+  "SONALIKA": [
+    "SONALIKA",
+    "SONALIKA INTERNATIONAL"
+  ],
+  "SWARAJ": [
+    "SWARAJ",
+    "SWARAJ MAZDA",
+    "SWARAJ MAZDA LTD."
+  ],
+  "TAFE": [
+    "TAFE",
+    "TAFE LTD",
+    "TAFE LIMITED",
+    "TAFE TRACTORS",
+    "TAFE MOTORS AND TRACTORS",
+    "TAFE MOTORS & TRACTORS (EICHER)",
+    "TAFE MOTORS AND TRACTORS LIMITED"
+  ],
+  "TATA": [
+    "TATA"
+  ],
+  "TVS": [
+    "TVS"
+  ],
+  "VOLVO": [
+    "VOLVO",
+    "VOLVO INDIA"
+  ]
+}

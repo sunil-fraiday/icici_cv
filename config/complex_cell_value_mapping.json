@@ -1,0 +1,1484 @@
+{
+  "_comment": "Complex cell value mapping for CV Grid Feb 26. Only values that the dynamic parser cannot handle correctly are included here. All other values (simple %, OLD:X%, COMP|..., etc.) are parsed dynamically. Rebuilt for Feb 26 grid: 3 retained from Nov, 34 new entries.",
+  "Old:25%": [
+    {
+      "commission_pct": 25.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "raw_condition": "Old:25%"
+    }
+  ],
+  "Old:30%": [
+    {
+      "commission_pct": 30.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "raw_condition": "Old:30%"
+    }
+  ],
+  "Old:35%": [
+    {
+      "commission_pct": 35.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "raw_condition": "Old:35%"
+    }
+  ],
+  "TATA|AL|>=6 yrs:15%": [
+    {
+      "commission_pct": 15.0,
+      "make": "TATA,ASHOK LEYLAND",
+      "years": "6.01-99"
+    }
+  ],
+  "TATA|AL|>=6 yrs:25%": [
+    {
+      "commission_pct": 25.0,
+      "make": "TATA,ASHOK LEYLAND",
+      "years": "6.01-99"
+    }
+  ],
+  "COMP|TATA|AL|>=10 yrs:20%": [
+    {
+      "commission_pct": 20.0,
+      "policy_type": "Comprehensive",
+      "make": "TATA,ASHOK LEYLAND",
+      "years": "10.01-99"
+    }
+  ],
+  "COMP|GJ1|TATA|AL|EITCHER:25%": [
+    {
+      "commission_pct": 25.0,
+      "policy_type": "Comprehensive",
+      "rto_sub_cluster": "GJ1",
+      "make": "TATA,ASHOK LEYLAND,EICHER MOTORS"
+    }
+  ],
+  "COMP|GJ1|TATA|AL|EITCHER|M&M:25%": [
+    {
+      "commission_pct": 25.0,
+      "policy_type": "Comprehensive",
+      "rto_sub_cluster": "GJ1",
+      "make": "TATA,ASHOK LEYLAND,EICHER MOTORS,MAHINDRA AND MAHINDRA"
+    }
+  ],
+  "COMP|GJ1|TATA|AL|EICHER:30%,COMP|GJ2:30%,Others:0%": [
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "rto_sub_cluster": "GJ1",
+      "make": "TATA,ASHOK LEYLAND,EICHER MOTORS"
+    },
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "rto_sub_cluster": "GJ2"
+    },
+    {
+      "commission_pct": 0.0,
+      "rto_sub_cluster": "GJ1",
+      "make": "!=TATA,ASHOK LEYLAND,EICHER MOTORS,BHARAT BENZ"
+    }
+  ],
+  "Comp|UK1|TATA|AL|M&M:35%,OTHERS:0%": [
+    {
+      "commission_pct": 35.0,
+      "policy_type": "Comprehensive",
+      "rto_sub_cluster": "UK1",
+      "make": "TATA,ASHOK LEYLAND,MAHINDRA AND MAHINDRA"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "!=TATA,ASHOK LEYLAND,MAHINDRA AND MAHINDRA,BHARAT BENZ"
+    }
+  ],
+  "BAJAJ|PIAGGIO|M&M:35%,OTHERS:0%": [
+    {
+      "commission_pct": 35.0,
+      "make": "BAJAJ,PIAGGIO,MAHINDRA AND MAHINDRA"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "!=BAJAJ,PIAGGIO,MAHINDRA AND MAHINDRA,BHARAT BENZ"
+    }
+  ],
+  "NEW|BAJAJ|PIAGGIO|M&M:0%,NEW|OTHERS:50%,OLD:45%": [
+    {
+      "commission_pct": 0.0,
+      "case_type": "New",
+      "make": "BAJAJ,PIAGGIO,MAHINDRA AND MAHINDRA"
+    },
+    {
+      "commission_pct": 50.0,
+      "case_type": "New",
+      "make": "!=BAJAJ,PIAGGIO,MAHINDRA AND MAHINDRA,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 45.0,
+      "case_type": "Used,Renewal,Renewal Breakin"
+    }
+  ],
+  "NEW|BAJAJ|PIAGGIO|M&M:0%,NEW|OTHERS:55%,OLD:55%": [
+    {
+      "commission_pct": 0.0,
+      "case_type": "New",
+      "make": "BAJAJ,PIAGGIO,MAHINDRA AND MAHINDRA"
+    },
+    {
+      "commission_pct": 55.0,
+      "case_type": "New",
+      "make": "!=BAJAJ,PIAGGIO,MAHINDRA AND MAHINDRA,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 55.0,
+      "case_type": "Used,Renewal,Renewal Breakin"
+    }
+  ],
+  "TATA|M&M:45%,UP1-EAST|MARUTI:40%": [
+    {
+      "commission_pct": 45.0,
+      "make": "TATA,MAHINDRA AND MAHINDRA"
+    },
+    {
+      "commission_pct": 40.0,
+      "rto_sub_cluster": "UP1-EAST",
+      "make": "MARUTI"
+    }
+  ],
+  "UP1-EAST|TATA|MARUTI|M&M:40%": [
+    {
+      "commission_pct": 40.0,
+      "rto_sub_cluster": "UP1-EAST",
+      "make": "TATA,MARUTI,MAHINDRA AND MAHINDRA"
+    }
+  ],
+  "M&M|NEW:37%,M&M|OLD:20%,OTHERS:0%": [
+    {
+      "commission_pct": 37.0,
+      "case_type": "New",
+      "make": "MAHINDRA AND MAHINDRA"
+    },
+    {
+      "commission_pct": 20.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "MAHINDRA AND MAHINDRA"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "!=MAHINDRA AND MAHINDRA,BHARAT BENZ"
+    }
+  ],
+  "COMP|EICHER|0 yrs:0%,COMP|EICHER|4-10 yrs:0%,COMP|OTHERS:35%": [
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "make": "EICHER MOTORS",
+      "case_type": "New"
+    },
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "make": "EICHER MOTORS",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "4-10"
+    },
+    {
+      "commission_pct": 35.0,
+      "policy_type": "Comprehensive",
+      "make": "!=EICHER MOTORS,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 35.0,
+      "policy_type": "Comprehensive",
+      "make": "EICHER MOTORS",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "0.01-3.99,10.01-99",
+      "_comment": "Gap fill: EICHER old vehicles at years not covered by 4-10 yrs get Others rate (35%)"
+    }
+  ],
+  "HR1:70%,HR2:67.5%": [
+    {
+      "commission_pct": 70.0,
+      "rto_sub_cluster": "HR1"
+    },
+    {
+      "commission_pct": 67.5,
+      "rto_sub_cluster": "HR2"
+    }
+  ],
+  "GJ1:45%,GJ2|TATA|AL:45%,OTHERS:0%": [
+    {
+      "commission_pct": 45.0,
+      "rto_sub_cluster": "GJ1"
+    },
+    {
+      "commission_pct": 45.0,
+      "rto_sub_cluster": "GJ2",
+      "make": "TATA,ASHOK LEYLAND"
+    },
+    {
+      "commission_pct": 0.0,
+      "specific_rto_codes": [
+        "GJ04",
+        "GJ07",
+        "GJ11",
+        "GJ12",
+        "GJ13",
+        "GJ17",
+        "GJ20",
+        "GJ22",
+        "GJ23",
+        "GJ24",
+        "GJ30",
+        "GJ31",
+        "GJ35"
+      ],
+      "make": "!=TATA,ASHOK LEYLAND,BHARAT BENZ"
+    }
+  ],
+  "GJ1:55%,GJ2|TATA:45%,OTHERS:0%": [
+    {
+      "commission_pct": 55.0,
+      "rto_sub_cluster": "GJ1"
+    },
+    {
+      "commission_pct": 45.0,
+      "rto_sub_cluster": "GJ2",
+      "make": "TATA"
+    },
+    {
+      "commission_pct": 0.0,
+      "specific_rto_codes": [
+        "GJ04",
+        "GJ07",
+        "GJ11",
+        "GJ12",
+        "GJ13",
+        "GJ17",
+        "GJ20",
+        "GJ22",
+        "GJ23",
+        "GJ24",
+        "GJ30",
+        "GJ31",
+        "GJ35"
+      ],
+      "make": "!=TATA,BHARAT BENZ"
+    }
+  ],
+  "UP1-EAST|TATA:35%,UP2-EAST|TATA:0%,OTHERS:35%": [
+    {
+      "commission_pct": 35.0,
+      "rto_sub_cluster": "UP1-EAST",
+      "make": "TATA"
+    },
+    {
+      "commission_pct": 0.0,
+      "rto_sub_cluster": "UP2-EAST",
+      "make": "TATA"
+    },
+    {
+      "commission_pct": 35.0,
+      "make": "!=TATA,BHARAT BENZ"
+    }
+  ],
+  "UP1-East:41%": [
+    {
+      "commission_pct": 41.0,
+      "rto_sub_cluster": "UP1-EAST"
+    }
+  ],
+  "NEW|UP1-WEST|TATA:35%": [
+    {
+      "commission_pct": 35.0,
+      "case_type": "New",
+      "rto_sub_cluster": "UP1-WEST",
+      "make": "TATA"
+    }
+  ],
+  "UP1-WEST|M&M|1-10 yrs:15%": [
+    {
+      "commission_pct": 15.0,
+      "rto_sub_cluster": "UP1-WEST",
+      "make": "MAHINDRA AND MAHINDRA",
+      "years": "1-10"
+    }
+  ],
+  "UP1-WEST|TATA|M&M|1-5 yrs:25%,UP1-WEST|TATA|M&M|>=6 yrs:50%": [
+    {
+      "commission_pct": 25.0,
+      "rto_sub_cluster": "UP1-WEST",
+      "make": "TATA,MAHINDRA AND MAHINDRA",
+      "years": "1-5"
+    },
+    {
+      "commission_pct": 50.0,
+      "rto_sub_cluster": "UP1-WEST",
+      "make": "TATA,MAHINDRA AND MAHINDRA",
+      "years": "6.01-99"
+    }
+  ],
+  "Drilling Rig|Cranes|Mobile Plant:0%,OTHERS:35%": [
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Drilling Rigs"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Crane"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Others"
+    },
+    {
+      "commission_pct": 35.0,
+      "vehicle_sub_type": "Construction Equipments,Agricultural Equipments,Trailer Only,Ambulance,Generator Van,HEARSE,Fire Brigade,TRACTOR / TRAILER,Recovery Van,Tractor Loader,Loader,Fork Lift Trucks,Excavators,Backhoe Loader,Motor Grader,Compactor,Road Rollers,Plane Loaders and Other,Road Sweeper,Bulldozer,Transit Mixer,Jetting Machine,Towing Van,Compressors,Fire Vehicles",
+      "_comment": "OTHERS = full MISC_CE list minus Drilling Rigs, Crane, Others (Mobile Plant)"
+    }
+  ],
+  "Drilling Rig|Cranes|Mobile Plant:0%,OTHERS:40%": [
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Drilling Rigs"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Crane"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Others"
+    },
+    {
+      "commission_pct": 40.0,
+      "vehicle_sub_type": "Construction Equipments,Agricultural Equipments,Trailer Only,Ambulance,Generator Van,HEARSE,Fire Brigade,TRACTOR / TRAILER,Recovery Van,Tractor Loader,Loader,Fork Lift Trucks,Excavators,Backhoe Loader,Motor Grader,Compactor,Road Rollers,Plane Loaders and Other,Road Sweeper,Bulldozer,Transit Mixer,Jetting Machine,Towing Van,Compressors,Fire Vehicles",
+      "_comment": "OTHERS = full MISC_CE list minus Drilling Rigs, Crane, Others (Mobile Plant)"
+    }
+  ],
+  "Drilling Rig|Cranes|Mobile Plant:0%,OTHERS:50%": [
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Drilling Rigs"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Crane"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Others"
+    },
+    {
+      "commission_pct": 50.0,
+      "vehicle_sub_type": "Construction Equipments,Agricultural Equipments,Trailer Only,Ambulance,Generator Van,HEARSE,Fire Brigade,TRACTOR / TRAILER,Recovery Van,Tractor Loader,Loader,Fork Lift Trucks,Excavators,Backhoe Loader,Motor Grader,Compactor,Road Rollers,Plane Loaders and Other,Road Sweeper,Bulldozer,Transit Mixer,Jetting Machine,Towing Van,Compressors,Fire Vehicles",
+      "_comment": "OTHERS = full MISC_CE list minus Drilling Rigs, Crane, Others (Mobile Plant)"
+    }
+  ],
+  "Drilling Rig|Cranes|Mobile Plant:0%,OTHERS:55%": [
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Drilling Rigs"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Crane"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Others"
+    },
+    {
+      "commission_pct": 55.0,
+      "vehicle_sub_type": "Construction Equipments,Agricultural Equipments,Trailer Only,Ambulance,Generator Van,HEARSE,Fire Brigade,TRACTOR / TRAILER,Recovery Van,Tractor Loader,Loader,Fork Lift Trucks,Excavators,Backhoe Loader,Motor Grader,Compactor,Road Rollers,Plane Loaders and Other,Road Sweeper,Bulldozer,Transit Mixer,Jetting Machine,Towing Van,Compressors,Fire Vehicles",
+      "_comment": "OTHERS = full MISC_CE list minus Drilling Rigs, Crane, Others (Mobile Plant)"
+    }
+  ],
+  "MOBILEPLANT:0%,FORKLIFT:0%,OTHERS:35%": [
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Others"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Fork Lift Trucks"
+    },
+    {
+      "commission_pct": 35.0,
+      "vehicle_sub_type": "Construction Equipments,Agricultural Equipments,Trailer Only,Ambulance,Generator Van,HEARSE,Fire Brigade,TRACTOR / TRAILER,Recovery Van,Tractor Loader,Loader,Excavators,Backhoe Loader,Motor Grader,Compactor,Road Rollers,Plane Loaders and Other,Road Sweeper,Bulldozer,Drilling Rigs,Transit Mixer,Jetting Machine,Towing Van,Compressors,Fire Vehicles",
+      "_comment": "OTHERS = full MISC_CE list minus Others (Mobile Plant), Fork Lift Trucks"
+    }
+  ],
+  "MOBILEPLANT|FORKLIFT:0%,OTHERS:25%": [
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Others"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Fork Lift Trucks"
+    },
+    {
+      "commission_pct": 25.0,
+      "vehicle_sub_type": "Construction Equipments,Agricultural Equipments,Trailer Only,Ambulance,Generator Van,HEARSE,Fire Brigade,TRACTOR / TRAILER,Recovery Van,Tractor Loader,Loader,Excavators,Backhoe Loader,Motor Grader,Compactor,Road Rollers,Plane Loaders and Other,Road Sweeper,Bulldozer,Drilling Rigs,Transit Mixer,Jetting Machine,Towing Van,Compressors,Fire Vehicles",
+      "_comment": "OTHERS = full MISC_CE list minus Others (Mobile Plant), Fork Lift Trucks"
+    }
+  ],
+  "KASHMIR|TATA:50%,KASHMIR|AL:45%,KASHMIR|M&M:35%,OTHERS:0%": [
+    {
+      "commission_pct": 50.0,
+      "rto_sub_cluster": "KASHMIR",
+      "make": "TATA"
+    },
+    {
+      "commission_pct": 45.0,
+      "rto_sub_cluster": "KASHMIR",
+      "make": "ASHOK LEYLAND"
+    },
+    {
+      "commission_pct": 35.0,
+      "rto_sub_cluster": "KASHMIR",
+      "make": "MAHINDRA AND MAHINDRA"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "!=TATA,ASHOK LEYLAND,MAHINDRA AND MAHINDRA,BHARAT BENZ"
+    }
+  ],
+  "SIMLA|SOLAN Incl:25%,OTHERS:0%": [
+    {
+      "commission_pct": 25.0,
+      "needs_review": true,
+      "review_reason": "Simla/Solan districts within HP: 25% — district-level restriction cannot be enforced automatically"
+    },
+    {
+      "commission_pct": 0.0
+    }
+  ],
+  "NEW|ASSAM1:45%,OTHERS:0": [
+    {
+      "commission_pct": 45.0,
+      "case_type": "New",
+      "rto_sub_cluster": "ASSAM1"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "Used,Renewal,Renewal Breakin"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New",
+      "specific_rto_codes": [
+        "AS04",
+        "AS10",
+        "AS11",
+        "AS13",
+        "AS14",
+        "AS18",
+        "AS21",
+        "AS22",
+        "AS24",
+        "AS31",
+        "AS34"
+      ]
+    }
+  ],
+  "MH03:0%,OLD|10+yrs:0%,OLD|Others:67%": [
+    {
+      "commission_pct": 0.0,
+      "needs_review": true,
+      "review_reason": "MH03 (Pune RTO) specific: 0%"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "10.01-99"
+    },
+    {
+      "commission_pct": 67.0,
+      "case_type": "Used,Renewal,Renewal Breakin"
+    }
+  ],
+  "PEN:0%,COMP|OTHERS:40%": [
+    {
+      "commission_pct": 0.0,
+      "needs_review": true,
+      "review_reason": "PEN (Petroleum tanker) vehicles: 0% — vehicle sub-type restriction cannot be enforced automatically"
+    },
+    {
+      "commission_pct": 40.0,
+      "policy_type": "Comprehensive"
+    }
+  ],
+  "SCOOTERINDIA:45%": [
+    {
+      "commission_pct": 45.0,
+      "make": "SCOOTERS INDIA"
+    }
+  ],
+  "_comment_select_district": "=== Select District / Sub-cluster entries added below ===",
+  "COMP|GJ1|EICHER|1-3 yrs:30%,COMP|GJ1|EICHER|6-10 yrs:30%,COMP|TATA:30%,OTHERS:0%": [
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "rto_sub_cluster": "GJ1",
+      "make": "EICHER MOTORS",
+      "years": "1-3"
+    },
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "rto_sub_cluster": "GJ1",
+      "make": "EICHER MOTORS",
+      "years": "6-10"
+    },
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "make": "TATA"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "!=EICHER MOTORS,TATA,BHARAT BENZ",
+      "specific_rto_codes": [
+        "DD01",
+        "DD02",
+        "DD03",
+        "DN03",
+        "DN08",
+        "DN09",
+        "GJ02",
+        "GJ04",
+        "GJ11",
+        "GJ12",
+        "GJ16",
+        "GJ19",
+        "GJ26",
+        "GJ34",
+        "GJ39"
+      ]
+    }
+  ],
+  "COMP|GJ1:25%": [
+    {
+      "commission_pct": 25.0,
+      "policy_type": "Comprehensive",
+      "rto_sub_cluster": "GJ1"
+    }
+  ],
+  "UP1-East|Fatehpur:0%,UP1-East|Ambedkarnagar:0%,UP1-East|Others:40%,UP2-East:0%": [
+    {
+      "commission_pct": 0.0,
+      "specific_rto_codes": [
+        "UP45"
+      ],
+      "review_note": "Fatehpur (UP71) is in UP-WEST cluster not UP-EAST — Fatehpur rule is dead for UP-EAST processing"
+    },
+    {
+      "commission_pct": 40.0,
+      "specific_rto_codes": [
+        "UP28",
+        "UP33",
+        "UP36",
+        "UP44",
+        "UP46",
+        "UP47",
+        "UP50",
+        "UP53",
+        "UP54",
+        "UP55",
+        "UP58",
+        "UP60",
+        "UP61",
+        "UP62",
+        "UP73",
+        "UP91"
+      ]
+    },
+    {
+      "commission_pct": 0.0,
+      "specific_rto_codes": [
+        "UP30",
+        "UP31",
+        "UP34",
+        "UP40",
+        "UP42",
+        "UP43",
+        "UP51",
+        "UP52",
+        "UP56",
+        "UP57",
+        "UP63",
+        "UP64",
+        "UP66",
+        "UP67",
+        "UP69",
+        "UP72",
+        "UP74",
+        "UP90",
+        "UP95",
+        "UP96"
+      ]
+    }
+  ],
+  "UP1-WEST|HP 31-40:0%,UP1-WEST|OTHERS:40%,UP2-WEST|HP <=20:40%,UP2-WEST|OTHERS:0%": [
+    {
+      "commission_pct": 0.0,
+      "needs_review": true,
+      "review_reason": "HP (Horsepower) qualifier cannot be expressed in output schema. UP-WEST sub-cluster split (UP1-WEST vs UP2-WEST RTOs) is also unknown — requires manual assignment."
+    },
+    {
+      "commission_pct": 40.0,
+      "needs_review": true,
+      "review_reason": "HP (Horsepower) qualifier cannot be expressed in output schema. UP-WEST sub-cluster split (UP1-WEST vs UP2-WEST RTOs) is also unknown — requires manual assignment."
+    }
+  ],
+  "_comment_others_april": "=== Others resolution entries for April 26 grid (48 new) ===",
+  "Omni|Magic|Eeco:0%,OLD|OTHERS:20%,NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "model": "MARUTI->Eeco,Omni"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "model": "TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 20.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New"
+    }
+  ],
+  "Omni|Magic|Eeco:0%,OLD|OTHERS:25%,NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "model": "MARUTI->Eeco,Omni"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "model": "TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 25.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New"
+    }
+  ],
+  "Omni|Magic|Eeco:0%,OLD|OTHERS:30%,NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "model": "MARUTI->Eeco,Omni"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "model": "TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 30.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New"
+    }
+  ],
+  "Omni|Magic|Eeco:0%,OLD|OTHERS:40%,NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "model": "MARUTI->Eeco,Omni"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "model": "TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 40.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New"
+    }
+  ],
+  "Omni|Magic|Eeco:0%,OLD|OTHERS:45%,NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "model": "MARUTI->Eeco,Omni"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "model": "TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 45.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New"
+    }
+  ],
+  "Omni|Magic|Eeco:0%,OLD|OTHERS:50%,NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "model": "MARUTI->Eeco,Omni"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "model": "TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 50.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New"
+    }
+  ],
+  "Omni|Magic|Eeco:0%,OTHERS:45%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "model": "MARUTI->Eeco,Omni"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "model": "TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 45.0,
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    }
+  ],
+  "Omni|Magic|Eeco:0%,OTHERS:50%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "model": "MARUTI->Eeco,Omni"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "model": "TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 50.0,
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    }
+  ],
+  "Omni|Magic|Eeco:0%,OLD|COMP|OTHERS:35%,OLD|AOTP|OTHERS:54%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "model": "MARUTI->Eeco,Omni"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "model": "TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 35.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 54.0,
+      "policy_type": "Third Party",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    }
+  ],
+  "Omni|Magic|Eeco:0%,OLD|COMP|OTHERS:35%,OLD|AOTP|OTHERS:50%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "model": "MARUTI->Eeco,Omni"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "model": "TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 35.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    },
+    {
+      "commission_pct": 50.0,
+      "policy_type": "Third Party",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "All",
+      "model": "!=MARUTI->Eeco,Omni,TATA->Magic,Magic Iris Ziva,Magic Iris,Magic Mantra,MAGIC EXPRESS,Ace Magic"
+    }
+  ],
+  ">=4 yrs:45%,OTHERS:0%": [
+    {
+      "commission_pct": 45.0,
+      "years": "4.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "years": "0-4",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  ">=4 yrs:45%, OTHERS:0%": [
+    {
+      "commission_pct": 45.0,
+      "years": "4.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "years": "0-4",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  ">=4 yrs:35%,OTHERS:0%": [
+    {
+      "commission_pct": 35.0,
+      "years": "4.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "years": "0-4",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  ">=6 yrs:10%,OTHERS:0%": [
+    {
+      "commission_pct": 10.0,
+      "years": "6.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "years": "0-6",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  "10+ yrs: 0%,OTHERS:42%": [
+    {
+      "commission_pct": 0.0,
+      "years": "10.01-99"
+    },
+    {
+      "commission_pct": 42.0,
+      "years": "0-10",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  "1-3 yrs:0%,OTHERS:25%": [
+    {
+      "commission_pct": 0.0,
+      "years": "1-3"
+    },
+    {
+      "commission_pct": 25.0,
+      "years": "0-0.99,3.01-99",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  "1-3yrs:0%,OTHERS:65%": [
+    {
+      "commission_pct": 0.0,
+      "years": "1-3"
+    },
+    {
+      "commission_pct": 65.0,
+      "years": "3.01-99",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  "OLD|>=4 yrs:49%,OTHERS:0%": [
+    {
+      "commission_pct": 49.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "4.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "0-4"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New"
+    }
+  ],
+  "OLD|1-3 yrs:0%,OTHERS:25%": [
+    {
+      "commission_pct": 0.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "1-3"
+    },
+    {
+      "commission_pct": 25.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "3.01-99",
+      "make": "!=BHARAT BENZ"
+    },
+    {
+      "commission_pct": 25.0,
+      "case_type": "New",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  "BAJAJ:0%,OTHERS:50%": [
+    {
+      "commission_pct": 0.0,
+      "make": "BAJAJ"
+    },
+    {
+      "commission_pct": 50.0,
+      "make": "!=BAJAJ,BHARAT BENZ"
+    }
+  ],
+  "BAJAJ|PIAGGIO|M&M:0%,OTHERS:27%": [
+    {
+      "commission_pct": 0.0,
+      "make": "BAJAJ,PIAGGIO,MAHINDRA AND MAHINDRA"
+    },
+    {
+      "commission_pct": 27.0,
+      "make": "!=BAJAJ,PIAGGIO,MAHINDRA AND MAHINDRA,BHARAT BENZ"
+    }
+  ],
+  "TATA|1-3 yrs:20%,OTHERS:0%": [
+    {
+      "commission_pct": 20.0,
+      "make": "TATA",
+      "years": "1-3"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "years": "0-0.99,3.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "!=TATA,BHARAT BENZ"
+    }
+  ],
+  "MARUTI|4-5 yrs:0%,OTHERS:20%": [
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "years": "4-5"
+    },
+    {
+      "commission_pct": 20.0,
+      "make": "MARUTI",
+      "years": "0-3.99,5.01-99"
+    },
+    {
+      "commission_pct": 20.0,
+      "make": "!=MARUTI,BHARAT BENZ"
+    }
+  ],
+  "OLD|TATA:45%,OLD|MARUTI|>=4 yrs:45%,OTHERS:0%": [
+    {
+      "commission_pct": 45.0,
+      "make": "TATA"
+    },
+    {
+      "commission_pct": 45.0,
+      "make": "MARUTI",
+      "years": "4.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "MARUTI",
+      "years": "0-4"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "!=TATA,MARUTI,BHARAT BENZ"
+    }
+  ],
+  "Age 4-5 yrs:0,OLD|OTHERS:55%": [
+    {
+      "commission_pct": 0.0,
+      "years": "4-5"
+    },
+    {
+      "commission_pct": 55.0,
+      "years": "0-3.99,5.01-99",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  "COMP|OLD:30%,OTHERS:0%": [
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin"
+    },
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "case_type": "New"
+    },
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Third Party"
+    }
+  ],
+  "COMP|OLD:45%,AOTP:5%,OTHERS:0%": [
+    {
+      "commission_pct": 45.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin"
+    },
+    {
+      "commission_pct": 5.0,
+      "policy_type": "Third Party"
+    },
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "case_type": "New"
+    }
+  ],
+  "COMP|1-3 yrs:30%,Others:42%": [
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "years": "1-3"
+    },
+    {
+      "commission_pct": 42.0,
+      "years": "3.01-99",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  "COMP|NEW:45%,COMP|OLD|>=6 yrs:43%,OTHERS:0%": [
+    {
+      "commission_pct": 45.0,
+      "policy_type": "Comprehensive",
+      "case_type": "New"
+    },
+    {
+      "commission_pct": 43.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "6.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "0-6"
+    }
+  ],
+  "COMP|AL:0%,COMP|OTHERS:20%": [
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "make": "ASHOK LEYLAND"
+    },
+    {
+      "commission_pct": 20.0,
+      "policy_type": "Comprehensive",
+      "make": "!=ASHOK LEYLAND,BHARAT BENZ"
+    }
+  ],
+  "COMP|AL:0%,COMP|OLD|OTHERS:15%,NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "make": "ASHOK LEYLAND"
+    },
+    {
+      "commission_pct": 15.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "!=ASHOK LEYLAND,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New"
+    }
+  ],
+  "COMP|TATA:28%,COMP|AL|>=10 yrs:28%,COMP|OTHERS:5%": [
+    {
+      "commission_pct": 28.0,
+      "policy_type": "Comprehensive",
+      "make": "TATA"
+    },
+    {
+      "commission_pct": 28.0,
+      "policy_type": "Comprehensive",
+      "make": "ASHOK LEYLAND",
+      "years": "10.01-99"
+    },
+    {
+      "commission_pct": 5.0,
+      "policy_type": "Comprehensive",
+      "make": "!=TATA,ASHOK LEYLAND,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 5.0,
+      "policy_type": "Comprehensive",
+      "make": "ASHOK LEYLAND",
+      "years": "0-10"
+    }
+  ],
+  "COMP|OLD|TATA:0%,COMP|OLD|OTHERS:30%,NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "TATA"
+    },
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "!=TATA,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New",
+      "make": "!=BHARAT BENZ"
+    }
+  ],
+  "COMP|OLD|1-3 yrs:0%,COMP|OLD|OTHERS:30%,NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "1-3"
+    },
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "3.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New"
+    }
+  ],
+  "COMP|OLD|EICHER:0%,COMP|OLD|OTHERS:20%,NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "EICHER MOTORS"
+    },
+    {
+      "commission_pct": 20.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "!=EICHER MOTORS,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New"
+    }
+  ],
+  "COMP|BOLERO|SUPRO:0%,COMP|OTHERS:50%": [
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "make": "MAHINDRA AND MAHINDRA",
+      "model": "MAHINDRA AND MAHINDRA->BOLERO,MAHINDRA AND MAHINDRA->SUPRO"
+    },
+    {
+      "commission_pct": 50.0,
+      "policy_type": "Comprehensive",
+      "model": "!=MAHINDRA AND MAHINDRA->BOLERO,MAHINDRA AND MAHINDRA->SUPRO"
+    }
+  ],
+  "COMP|OLD|MARUTI|City Meter Taxi:22%, OTHERS:0%": [
+    {
+      "commission_pct": 22.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "MARUTI",
+      "city_taxi_meter": "Yes"
+    },
+    {
+      "commission_pct": 0.0
+    }
+  ],
+  "COMP|EICHER|6-10 yrs:0%,COMP|OLD|OTHERS:25%,COMP|NEW:0%": [
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "make": "EICHER MOTORS",
+      "years": "6-10"
+    },
+    {
+      "commission_pct": 25.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "!=EICHER MOTORS,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 25.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "EICHER MOTORS",
+      "years": "0-5.99,10.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "case_type": "New"
+    }
+  ],
+  "COMP|NEW:0%,COMP|EICHER|6-10 yrs:0%,COMP|OLD|OTHERS:30%": [
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "case_type": "New"
+    },
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Comprehensive",
+      "make": "EICHER MOTORS",
+      "years": "6-10"
+    },
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "!=EICHER MOTORS,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 30.0,
+      "policy_type": "Comprehensive",
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "EICHER MOTORS",
+      "years": "0-5.99,10.01-99"
+    }
+  ],
+  "TATA|AL|OLD|6-10 yrs: 0%,TATA|AL|OLD|1-5 yrs|10+ yrs: 15%,OTHERS:0%": [
+    {
+      "commission_pct": 0.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "TATA,ASHOK LEYLAND",
+      "years": "6-10"
+    },
+    {
+      "commission_pct": 15.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "TATA,ASHOK LEYLAND",
+      "years": "1-5.99"
+    },
+    {
+      "commission_pct": 15.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "make": "TATA,ASHOK LEYLAND",
+      "years": "10.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "!=TATA,ASHOK LEYLAND,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "New",
+      "make": "TATA,ASHOK LEYLAND"
+    }
+  ],
+  "AL|1-3yrs|10+ YRS:0%,TATA|1-5yrs:0%,EICHER|4-10yrs:0%,OTHERS:25%": [
+    {
+      "commission_pct": 0.0,
+      "make": "ASHOK LEYLAND",
+      "years": "1-3"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "ASHOK LEYLAND",
+      "years": "10.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "TATA",
+      "years": "1-5"
+    },
+    {
+      "commission_pct": 0.0,
+      "make": "EICHER MOTORS",
+      "years": "4-10"
+    },
+    {
+      "commission_pct": 25.0,
+      "make": "!=ASHOK LEYLAND,TATA,EICHER MOTORS,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 25.0,
+      "make": "ASHOK LEYLAND",
+      "years": "3.01-10"
+    },
+    {
+      "commission_pct": 25.0,
+      "make": "TATA",
+      "years": "5.01-99"
+    },
+    {
+      "commission_pct": 25.0,
+      "make": "EICHER MOTORS",
+      "years": "0-3.99,10.01-99"
+    }
+  ],
+  "New:40%,OLD|4-5 ys:0%,OLD|Others:35%": [
+    {
+      "commission_pct": 40.0,
+      "case_type": "New"
+    },
+    {
+      "commission_pct": 0.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "4-5"
+    },
+    {
+      "commission_pct": 35.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "years": "0-3.99,5.01-99"
+    }
+  ],
+  "NEW|BAJAJ|PIAGGIO|M&M:0%,NEW|OTHERS:45%,OLD:40%": [
+    {
+      "commission_pct": 0.0,
+      "case_type": "New",
+      "make": "BAJAJ,PIAGGIO,MAHINDRA AND MAHINDRA"
+    },
+    {
+      "commission_pct": 45.0,
+      "case_type": "New",
+      "make": "!=BAJAJ,PIAGGIO,MAHINDRA AND MAHINDRA,BHARAT BENZ"
+    },
+    {
+      "commission_pct": 40.0,
+      "case_type": "Used,Renewal,Renewal Breakin"
+    }
+  ],
+  "JK1|<=10 yrs:28%,OTHERS:0%": [
+    {
+      "commission_pct": 28.0,
+      "rto_sub_cluster": "JK1",
+      "years": "0-10"
+    },
+    {
+      "commission_pct": 0.0,
+      "rto_sub_cluster": "JK1",
+      "years": "10.01-99"
+    },
+    {
+      "commission_pct": 0.0,
+      "rto_sub_cluster": "JK2"
+    }
+  ],
+  "KA1|HP 41-49:0%,KA1|OTHERS:38%,KA2:0%": [
+    {
+      "commission_pct": 0.0,
+      "rto_sub_cluster": "KA1",
+      "needs_review": true,
+      "review_reason": "HP (Horsepower) 41-49 constraint cannot be expressed in output schema. KA1|HP 41-49:0%"
+    },
+    {
+      "commission_pct": 38.0,
+      "rto_sub_cluster": "KA1",
+      "needs_review": true,
+      "review_reason": "KA1|OTHERS:38% — should exclude HP 41-49 but HP constraint cannot be expressed"
+    },
+    {
+      "commission_pct": 0.0,
+      "rto_sub_cluster": "KA2"
+    }
+  ],
+  "HP 31-40:0%,OTHERS:20%": [
+    {
+      "commission_pct": 0.0,
+      "needs_review": true,
+      "review_reason": "HP (Horsepower) 31-40 constraint cannot be expressed in output schema"
+    },
+    {
+      "commission_pct": 20.0,
+      "needs_review": true,
+      "review_reason": "OTHERS:20% — should exclude HP 31-40 but HP constraint cannot be expressed"
+    }
+  ],
+  "NEW|ASSAM1:45%,OLD|ASSAM1:49%OTHERS:0%": [
+    {
+      "commission_pct": 45.0,
+      "case_type": "New",
+      "rto_sub_cluster": "ASSAM1"
+    },
+    {
+      "commission_pct": 49.0,
+      "case_type": "Used,Renewal,Renewal Breakin",
+      "rto_sub_cluster": "ASSAM1"
+    },
+    {
+      "commission_pct": 0.0,
+      "rto_sub_cluster": "ASSAM2"
+    }
+  ],
+  "Drilling Rig|Cranes|Mobile Plant:0%,COMP|OTHERS:40%,AOTP:0%": [
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Drilling Rigs"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Crane"
+    },
+    {
+      "commission_pct": 0.0,
+      "vehicle_sub_type": "Others"
+    },
+    {
+      "commission_pct": 40.0,
+      "policy_type": "Comprehensive",
+      "vehicle_sub_type": "Construction Equipments,Agricultural Equipments,Trailer Only,Ambulance,Generator Van,HEARSE,Fire Brigade,TRACTOR / TRAILER,Recovery Van,Tractor Loader,Loader,Fork Lift Trucks,Excavators,Backhoe Loader,Motor Grader,Compactor,Road Rollers,Plane Loaders and Other,Road Sweeper,Bulldozer,Transit Mixer,Jetting Machine,Towing Van,Compressors,Fire Vehicles",
+      "_comment": "OTHERS = full MISC_CE list minus Drilling Rigs, Crane, Others (Mobile Plant)"
+    },
+    {
+      "commission_pct": 0.0,
+      "policy_type": "Third Party",
+      "vehicle_sub_type": "Construction Equipments,Agricultural Equipments,Trailer Only,Ambulance,Generator Van,HEARSE,Fire Brigade,TRACTOR / TRAILER,Recovery Van,Tractor Loader,Loader,Fork Lift Trucks,Excavators,Backhoe Loader,Motor Grader,Compactor,Road Rollers,Plane Loaders and Other,Road Sweeper,Bulldozer,Transit Mixer,Jetting Machine,Towing Van,Compressors,Fire Vehicles",
+      "_comment": "AOTP OTHERS = full MISC_CE list minus Drilling Rigs, Crane, Others (Mobile Plant)"
+    }
+  ]
+}

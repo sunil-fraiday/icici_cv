@@ -1,0 +1,29 @@
+{
+  "_comment": "Temporary ad-hoc list of (cluster, segment) combos to force-mark as needs_review. Remove entries when resolved.",
+  "combos": [
+    {"cluster": "GUJARAT",   "segment": "MHCV 20-40T Tanker"},
+    {"cluster": "LUCKNOW",   "segment": "MHCV 12-20T Truck"},
+    {"cluster": "MUMBAI",    "segment": "MHCV 12-20T Tanker"},
+    {"cluster": "MUMBAI",    "segment": "MHCV 12-20T Tipper"},
+    {"cluster": "MUMBAI",    "segment": "MHCV 12-20T Truck"},
+    {"cluster": "MUMBAI",    "segment": "MHCV 20-40T Tanker"},
+    {"cluster": "MUMBAI",    "segment": "MHCV 20-40T Tipper"},
+    {"cluster": "MUMBAI",    "segment": "MHCV 20-40T Trailer"},
+    {"cluster": "MUMBAI",    "segment": "MHCV 20-40T Truck"},
+    {"cluster": "MUMBAI",    "segment": "MHCV >40T Tanker"},
+    {"cluster": "RAJASTHAN", "segment": "MHCV 12-20T Truck"},
+    {"cluster": "RAJASTHAN", "segment": "MHCV >40T Truck"},
+    {"cluster": "KOLKATA",   "segment": "MHCV 12-20T Truck"},
+    {"cluster": "LUDHIANA",  "segment": "SCV <2450 GVW New"},
+    {"cluster": "LUDHIANA",  "segment": "SCV <2450 GVW Old"},
+    {"cluster": "PUNE",      "segment": "MHCV 12-20T Tanker"},
+    {"cluster": "PUNE",      "segment": "MHCV 12-20T Tipper"},
+    {"cluster": "PUNE",      "segment": "MHCV 12-20T Truck"},
+    {"cluster": "PUNE",      "segment": "MHCV 20-40T Tanker"},
+    {"cluster": "PUNE",      "segment": "MHCV 20-40T Trailer"},
+    {"cluster": "PUNE",      "segment": "MHCV 20-40T Truck"},
+    {"cluster": "PUNE",      "segment": "MHCV >40T Tipper/ Dumper"},
+    {"cluster": "PUNJAB",    "segment": "SCV <2450 GVW New"},
+    {"cluster": "PUNJAB",    "segment": "SCV <2450 GVW Old"}
+  ]
+}
